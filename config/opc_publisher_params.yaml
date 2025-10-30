@@ -1,0 +1,24 @@
+opc_publisher_node:
+  ros__parameters:
+    pose_topic: "/pcl_pose"
+    map_pcd_path: "/home/kazuma/robomech_ws/data/output/global_opc_bloom_10.pcd"
+    frame_id: "map"
+
+    # grid/meta (must match the map creator outputs)
+    grid_size: 10.0
+    min_x: -52.7976
+    min_y: -72.1432
+    nx: 18
+    ny: 16
+    # nx: 9
+    # ny: 8
+    # nx: 6
+    # ny: 6
+    eps: 1.0e-6
+
+    # bloom config (must match the map creator)
+    bloom_m_bits: 128
+    bloom_k_hash: 6
+
+    # optional gating
+    max_range: -1.0   # <=0 to disable, e.g., 80.0 for 80m radius

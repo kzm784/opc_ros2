@@ -1,0 +1,28 @@
+opc_map_creater_node:
+  ros__parameters:
+
+    # Input / Output
+    input_pcd_path: "/home/kazuma/robomech_ws/data/ex_5th_raw_subsampled.pcd"
+    output_dir: "/home/kazuma/robomech_ws/data/output"
+
+    # Grid & filtering
+    grid_size: 30.0
+    voxel_leaf_size: 1.0
+    hpr_radius: -1.0
+    hpr_radius_scale: 100.0
+
+    # Statistical Outlier Removal (SOR)
+    use_sor: true
+    sor_mean_k: 50
+    sor_stddev: 1.0
+
+    # Progressive Morphological Filter (Ground extraction)
+    extract_ground: true
+    pmf_max_win: 20
+    pmf_slope: 1.0
+    pmf_init_dist: 0.5
+    pmf_max_dist: 3.0
+
+    # Bloom filter (visibility encoding)
+    bloom_m_bits: 128
+    bloom_k_hash: 6
